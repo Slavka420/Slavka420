@@ -20,6 +20,6 @@ Currently learning: **Looker Studio** and **Jira**.
 
 ### Looking for
 
-A part-time role or internship in **AI, automation or data** in Vilnius – 20–25 hours a week alongside my studies, with a team I can grow with long-term.
+A junior job or internship in **AI, automation, data or IT**, in Vilnius or remote, with a team I can grow with long-term.
 
 📫 [LinkedIn](https://www.linkedin.com/in/saulius-petkevi%C4%8Dius-a16763410)
