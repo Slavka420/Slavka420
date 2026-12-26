@@ -1,25 +1,17 @@
-## Hi, I'm Saulius 👋
+## Hi, I'm Saulius
 
-**Artificial Intelligence Systems student at VILNIUS TECH.** I build AI agents and automation in Python – and I test them, so I know they actually work.
+I study Artificial Intelligence Systems at VILNIUS TECH. I build small AI and data tools in Python and SQL.
 
-### What I've built
+### Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**support-chatbot-evals**](https://github.com/Slavka420/support-chatbot-evals) | Customer-support chatbot that answers only from a help center, hands security and billing cases to a human, works in Lithuanian and English. Includes a ticket classifier and an eval suite (rules + LLM judge) – **10/10 cases pass**. | Anthropic API, tool use, structured outputs, evals |
-| [**job-scraper-playwright**](https://github.com/Slavka420/job-scraper-playwright) | Collects every posting from a careers page (232 jobs in ~15 s), stores them in SQLite and reports what is new since the last run. | Python, Playwright, SQLite, pytest |
-| [**ai-agent-from-scratch**](https://github.com/Slavka420/ai-agent-from-scratch) | An AI agent with no framework: the tool-use loop written by hand to understand how agents work inside. | Python, Anthropic API |
-
-I also use AI agents every day: Claude Code connected to Gmail, Google Drive and a browser through MCP, with skills, hooks and scheduled tasks that automate my own workflows.
-
-### Tools I work with
-
-**Python** · **Anthropic API** (tool use, structured outputs, prompt caching) · **Claude Code** · **MCP** · **Playwright** · **SQLite** · **pytest** · **Git** · **PowerShell** · **MATLAB**
-
-Currently learning: **Looker Studio** and **Jira**.
+| Project | What it does |
+|---|---|
+| [lithuanian-it-job-market](https://github.com/Slavka420/lithuanian-it-job-market) | 368 real IT and data job ads from 68 employers in a SQL database. It shows which skills companies ask for and what they pay, with 17 data checks and a measured accuracy. |
+| [support-chatbot-evals](https://github.com/Slavka420/support-chatbot-evals) | A customer support chatbot in Lithuanian and English. It answers only from a help center and passes billing errors and hacked accounts to a person. 10 test conversations check it. |
+| [job-scraper-playwright](https://github.com/Slavka420/job-scraper-playwright) | Collects job ads from a careers page (232 ads in about 15 seconds on 26 November 2026) and reports only what is new since the last run. |
 
 ### Looking for
 
-A junior job or internship in **AI, automation, data or IT**, in Vilnius or remote, with a team I can grow with long-term.
+An internship or junior job in AI, automation, data or IT, in Vilnius or remote.
 
-📫 [LinkedIn](https://www.linkedin.com/in/saulius-petkevi%C4%8Dius-a16763410)
+[LinkedIn](https://www.linkedin.com/in/saulius-petkevi%C4%8Dius-a16763410)
